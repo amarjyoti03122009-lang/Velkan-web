@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Velkan Threads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">VELKAN THREADS</div>
+    <nav class="links">
+      <a href="index.html">Home</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <main class="shop" id="support">
+    <h2>Contact Us</h2>
+    <p class="muted">Questions, orders or wholesale? Send us a message.</p>
+
+    <form class="card" action="mailto:hello@velkanthreads.example" method="post" enctype="text/plain">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required />
+
+      <label for="msg">Message</label>
+      <textarea id="msg" name="message" rows="5" required></textarea>
+
+      <button class="btn" type="submit">Send</button>
+    </form>
+
+    <p style="color:#b0b0b0; margin-top:10px; font-size:14px">Tip: replace <code>hello@velkanthreads.example</code> in <code>contact.html</code> with your real email or WhatsApp link.</p>
+  </main>
+
+  <style>
+    form.card{display:flex; flex-direction:column; gap:10px}
+    input, textarea{
+      background:#0e0e0e; color:#e7e7e7; border:1px solid #1a1a1a;
+      border-radius:12px; padding:10px 12px; font:inherit;
+    }
+    label{font-weight:600}
+    code{background:#0a0a0a; padding:2px 6px; border-radius:6px}
+  </style>
+</body>
+</html>

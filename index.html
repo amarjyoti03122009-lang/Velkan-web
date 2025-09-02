@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velkan Threads</title>
+  <meta name="description" content="Velkan Threads — Premiumness in every thread." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">VELKAN THREADS</div>
+    <nav class="links">
+      <a href="#shop">Shop</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Premiumness in every thread</h1>
+      <p>Luxury clothing made for modern elegance.</p>
+      <a class="btn" href="#shop">Shop Now</a>
+    </section>
+
+    <section id="shop" class="shop">
+      <h2>Featured Collection</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="thumb" aria-hidden="true"></div>
+          <h3>Velkan Classic Tee</h3>
+          <p>Soft cotton, tailored fit.</p>
+          <div class="price-row">
+            <span class="price">₹999</span>
+            <a class="btn ghost" href="contact.html">Enquire</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true"></div>
+          <h3>Emerald Overshirt</h3>
+          <p>Signature dark-green tone.</p>
+          <div class="price-row">
+            <span class="price">₹1,899</span>
+            <a class="btn ghost" href="contact.html">Enquire</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" aria-hidden="true"></div>
+          <h3>Monogram Hoodie</h3>
+          <p>Warm fleece, minimal logo.</p>
+          <div class="price-row">
+            <span class="price">₹2,499</span>
+            <a class="btn ghost" href="contact.html">Enquire</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Velkan Threads · <a href="contact.html">Contact</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
